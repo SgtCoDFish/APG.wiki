@@ -35,6 +35,7 @@ cmake -G "Unix Makefiles" -DCMAKE_PREFIX_PATH=/MinGW -DZLIB_LIBRARIES=/MinGW/lib
 # we define the zlib library specifically because MinGW can get confused if it finds a zlib dll on the PATH
 make && make install # and copy paste to /MinGW
 ```
+*Note:* The tmxparser dll might appear in the lib folder after installation; you'll have to copy this manually to bin.
 
 - [SDL2](https://www.libsdl.org/download-2.0.php)   
 While SDL2's development libraries do come installed, you might need to download a DLL to actually run the examples/your applications. This can probably be found on the SDL2 site above.
