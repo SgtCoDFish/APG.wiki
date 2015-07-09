@@ -1,6 +1,6 @@
 Windows can be notoriously tricky to get started with. The following however should do the trick for a fresh install of MinGW; tested on Windows 8 but should work on any recent version.
 
-**NOTE**: If you already have a MinGW installation you're on your own; you might want to consider backing up your existing install and just following the below anyway.
+**NOTE**: If you already have a MinGW installation you're on your own; you might want to consider backing up your existing install and just following the below anyway. If you want to compile with Visual Studio, please do give it a go and get back with how it went; it's probably best to compile with Visual Studio on Windows but it's not officially supported (yet!).
 
 # Installation #
 
