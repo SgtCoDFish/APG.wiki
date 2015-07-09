@@ -36,6 +36,9 @@ cmake -G "Unix Makefiles" -DCMAKE_PREFIX_PATH=/MinGW -DZLIB_LIBRARIES=/MinGW/lib
 make && make install # and copy paste to /MinGW
 ```
 
+- [SDL2](https://www.libsdl.org/download-2.0.php)   
+While SDL2's development libraries do come installed, you might need to download a DLL to actually run the examples/your applications. This can probably be found on the SDL2 site above.
+
 ## Compiling APG ##
 Just compiling the library should go smoothly if you've set up your dependencies correctly. It should be as simple as:
 
